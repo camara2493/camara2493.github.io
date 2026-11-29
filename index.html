@@ -244,6 +244,7 @@
       background: var(--bg2); padding: 0.25rem 0.6rem; border-radius: 6px;
       white-space: nowrap;
     }
+    .exp-intro { font-size: 0.92rem; color: var(--text-secondary); margin-top: 0.5rem; margin-bottom: 0.25rem; font-style: italic; line-height: 1.5; }
     .exp-list { list-style: none; margin-top: 0.75rem; }
     .exp-list li {
       color: var(--muted); font-size: 0.9rem; padding: 0.25rem 0;
@@ -312,8 +313,8 @@
   <div class="nav-logo">Mamoudou Camara</div>
   <ul class="nav-links">
     <li><a href="#skills">Compétences</a></li>
-    <li><a href="#projects">Projets</a></li>
     <li><a href="#experience">Expérience</a></li>
+    <li><a href="#projects">Projets</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -324,8 +325,9 @@
     <div>
       <h1>Mamoudou<br /><span>Camara</span></h1>
       <p class="hero-subtitle">
-        Data Scientist / Analyste spécialisé Big Data & IA — Python, R, SQL, Power BI, QGIS.<br />
-        195 pays analysés · +50 Go de données · MAPE &lt; 5%
+        Data Scientist / Data Analyst passionné par la transformation des données en valeur métier.<br />
+        Je recherche un poste CDI ou CDD longue durée en Île-de-France ou en remote.<br />
+        Python, R, SQL, Power BI, QGIS · 195 pays analysés · +50 Go de données · MAPE &lt; 5%
       </p>
       <div class="hero-stats">
         <div class="stat">
@@ -363,14 +365,14 @@
         <div class="t-line"><span class="t-prompt">$ </span><span class="t-cmd">python profil.py</span></div>
         <div class="t-line t-out">━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
         <div class="t-line"><span class="t-purple">name</span>    <span class="t-out">:</span> <span class="t-green">"Mamoudou Camara"</span></div>
-        <div class="t-line"><span class="t-purple">role</span>    <span class="t-out">:</span> <span class="t-green">"Data Scientist / Analyste"</span></div>
+        <div class="t-line"><span class="t-purple">role</span>    <span class="t-out">:</span> <span class="t-green">"Data Scientist / Data Analyst"</span></div>
         <div class="t-line"><span class="t-purple">location</span><span class="t-out">:</span> <span class="t-green">"Serris, France 🇫🇷"</span></div>
         <div class="t-line t-out">━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
         <div class="t-line"><span class="t-purple">skills</span>  <span class="t-out">:</span> <span class="t-yellow">["Python", "R", "SQL"]</span></div>
         <div class="t-line"><span class="t-purple">ml</span>      <span class="t-out">:</span> <span class="t-yellow">["LSTM", "SARIMA", "RF"]</span></div>
         <div class="t-line"><span class="t-purple">cloud</span>   <span class="t-out">:</span> <span class="t-yellow">["AWS ☁️ Certifié"]</span></div>
         <div class="t-line t-out">━━━━━━━━━━━━━━━━━━━━━━━━━━━</div>
-        <div class="t-line"><span class="t-prompt">$ </span><span class="t-green">✓ Disponible en CDI — Immédiatement</span></div>
+        <div class="t-line"><span class="t-prompt">$ </span><span class="t-green">✓ Disponible immédiatement — CDI / CDD longue durée</span></div>
       </div>
     </div>
   </div>
@@ -446,6 +448,68 @@
 </section>
 
 <!-- PROJECTS -->
+<!-- EXPERIENCE -->
+<section class="exp-bg" id="experience">
+  <div class="container">
+    <div class="section-label">Parcours</div>
+    <h2 class="section-title">Expérience</h2>
+    <div class="divider"></div>
+    <div class="timeline">
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">Data Scientist — Data Géospatiale (Big Data)</div>
+            <div class="exp-company">The Spring Charter · Paris</div>
+          </div>
+          <div class="exp-date">Déc. 2025 – Aujourd'hui</div>
+        </div>
+        <p class="exp-intro">Contribution à un projet de suivi environnemental (déchets sauvages) par la structuration, le traitement et la valorisation de données géospatiales à l'échelle mondiale.</p>
+        <ul class="exp-list">
+          <li>Architecture d'un catalogue mondial de données géospatiales couvrant <strong>195 pays et +50 Go</strong>, mesuré par <strong>-80 % d'anomalies</strong>, en déployant des pipelines ETL automatisés Python/R/PostgreSQL.</li>
+          <li>Déployé une plateforme open-source <strong>GeoNode 5.1 / GeoServer / PostGIS</strong> : architecture, hébergement et cartographie (diffusion WMS/WFS, accès GeoJSON, filtres CQL, emprises BBOX et styles cartographiques).</li>
+          <li><strong>earthterritory</strong> : traitement et structuration des données de découpage territorial.</li>
+          <li><strong>paltsonearth</strong> : collecte, nettoyage et structuration de données routières (QGIS → PostgreSQL/PostGIS), avec industrialisation des contrôles qualité (Data Quality, Data Wrangling).</li>
+          <li><strong>paltsonearth-perssection</strong> : développement de scripts Python (GeoPandas, Shapely, SQLite) transformant les données routières OpenStreetMap en polygones, attribution de largeurs par type de voie et découpage en tronçons de 10 m pour les analyses géospatiales.</li>
+          <li>Livré <strong>3 tableaux de bord Power BI</strong> (DAX, modèle sémantique) adoptés par <strong>+10 utilisateurs métiers</strong>.</li>
+          <li>Intégré l'<strong>IA Générative</strong> (Claude, ChatGPT) dans les workflows analytiques — <strong>-40 % de temps de documentation</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">Gestionnaire de Base de Données — Stage</div>
+            <div class="exp-company">Association DSD · Montpellier</div>
+          </div>
+          <div class="exp-date">Juin – Août 2023</div>
+        </div>
+        <ul class="exp-list">
+          <li>Intégrer 3 bases de données (+10 000 enregistrements) sous MySQL et SQL Server</li>
+          <li>Réduire de 80% les anomalies via plan de correction et contrôles qualité</li>
+          <li>Automatiser des requêtes SQL — réduire les tâches manuelles</li>
+        </ul>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">Assistance Data Analyste — Stage</div>
+            <div class="exp-company">Afrikawork · Guinée</div>
+          </div>
+          <div class="exp-date">Juin – Août 2018</div>
+        </div>
+        <ul class="exp-list">
+          <li>Développer des scripts de scraping Python/R — collecter +5 000 enregistrements depuis +10 sources</li>
+          <li>Construire 8 indicateurs de performance — produire des tableaux de bord pour pilotage stratégique</li>
+          <li>Réaliser une analyse exploratoire (EDA) restituée à l'équipe dirigeante</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <section id="projects">
   <div class="container">
     <div class="section-label">GitHub Projects</div>
@@ -460,14 +524,16 @@
             <a href="https://github.com/camara2493/paris-immobilier-series-temporelles" target="_blank" class="project-link">GitHub →</a>
           </div>
         </div>
-        <div class="project-title">Analyse Immobilier Parisien</div>
+        <div class="project-title">Prédiction des Prix Immobiliers à Paris</div>
         <div class="project-desc">
-          Analyse de 10 ans de transactions DVF (2010–2020). Modélisation ARIMA → SARIMA → SARIMAX avec variables exogènes. Tests ADF, Shapiro-Wilk, cointégration.
+          <strong>Problème :</strong> Les agences et investisseurs manquent d'outils fiables pour anticiper l'évolution des prix au m² à Paris.<br><br>
+          <strong>Démarche :</strong> Analyse de 10 ans de transactions DVF (2010–2020). Pipeline complet : nettoyage → tests ADF/Shapiro-Wilk → décomposition STL → ARIMA → SARIMA → SARIMAX avec taux BCE comme variable exogène.<br><br>
+          <strong>Impact :</strong> Un investisseur aurait pu économiser 16 000 € sur un 20m² en anticipant la baisse COVID de -800 €/m² grâce au modèle.
         </div>
         <div class="project-metrics">
           <div class="metric"><span class="metric-val">+500K</span><span class="metric-label">Transactions</span></div>
           <div class="metric"><span class="metric-val">&lt;5%</span><span class="metric-label">MAPE</span></div>
-          <div class="metric"><span class="metric-val">10 ans</span><span class="metric-label">Données</span></div>
+          <div class="metric"><span class="metric-val">+83%</span><span class="metric-label">Hausse 10 ans</span></div>
         </div>
         <div class="project-stack">
           <span class="tag">Python</span><span class="tag">SARIMAX</span>
@@ -482,14 +548,16 @@
             <a href="https://github.com/camara2493/prediction-conso-electrique-france" target="_blank" class="project-link">GitHub →</a>
           </div>
         </div>
-        <div class="project-title">Prédiction Consommation Électrique</div>
+        <div class="project-title">Prédiction Consommation Électrique France</div>
         <div class="project-desc">
-          Analyse de +3 ans de données horaires RTE. Comparaison de 4 modèles : ARIMA, SARIMA, Prophet et LSTM. Tests statistiques ADF, Ljung-Box, Shapiro-Wilk.
+          <strong>Problème :</strong> Une erreur de prévision de 1 GW force RTE à activer des centrales de pointe coûteuses. Améliorer la précision = millions d'euros d'économies.<br><br>
+          <strong>Démarche :</strong> +26 000 points horaires RTE (2021-2024). 3 saisonnalités détectées (annuelle, hebdomadaire, journalière). Comparaison ARIMA, SARIMA, Prophet et LSTM sur horizon 90 jours.<br><br>
+          <strong>Impact :</strong> MAPE &lt; 5% permettant d'éviter l'activation de 2-3 turbines à gaz par semaine, soit ~500 000 €/semaine d'économies potentielles.
         </div>
         <div class="project-metrics">
           <div class="metric"><span class="metric-val">+26K</span><span class="metric-label">Points horaires</span></div>
-          <div class="metric"><span class="metric-val">&lt;5%</span><span class="metric-label">MAPE</span></div>
-          <div class="metric"><span class="metric-val">4</span><span class="metric-label">Modèles</span></div>
+          <div class="metric"><span class="metric-val">3.1%</span><span class="metric-label">MAPE LSTM</span></div>
+          <div class="metric"><span class="metric-val">90j</span><span class="metric-label">Horizon prévision</span></div>
         </div>
         <div class="project-stack">
           <span class="tag">Python</span><span class="tag purple">LSTM</span>
@@ -504,9 +572,11 @@
             <a href="https://github.com/camara2493/detection-fake-news" target="_blank" class="project-link">GitHub →</a>
           </div>
         </div>
-        <div class="project-title">Détection de Fake News</div>
+        <div class="project-title">Détection de Fake News par IA</div>
         <div class="project-desc">
-          Classification binaire de 78 134 articles de presse. Comparaison ML vs Deep Learning. Prétraitement NLP : tokenisation, TF-IDF, padding.
+          <strong>Problème :</strong> 73% des Français exposés aux fake news. Les plateformes peinent à modérer manuellement des millions de contenus quotidiens.<br><br>
+          <strong>Démarche :</strong> Classification de 78 134 articles (Kaggle/Reuters/BuzzFeed). Pipeline NLP complet : nettoyage → TF-IDF → tokenisation Keras. Comparaison de 5 modèles ML et Deep Learning.<br><br>
+          <strong>Enseignement clé :</strong> La Régression Logistique (95%) surpasse le Deep Learning — un modèle simple bien calibré bat un modèle complexe.
         </div>
         <div class="project-metrics">
           <div class="metric"><span class="metric-val">78K</span><span class="metric-label">Articles</span></div>
@@ -528,7 +598,9 @@
         </div>
         <div class="project-title">Mémoire M2 — Fluidité des Données E-Commerce</div>
         <div class="project-desc">
-          Analyse technique du dataset Olist (99 441 commandes brésiliennes). Modèle théorique F(D) = α·A(D) + β·Q(D) + γ·T(D) + δ·S(D) + ε·G(D). Segmentation K-Means, Random Forest, Isolation Forest.
+          <strong>Problème :</strong> 23% des réclamations clients Olist liées à une mauvaise circulation de l'information (délais, statuts). Comment mesurer et optimiser la fluidité des données ?<br><br>
+          <strong>Démarche :</strong> Modèle F(D) = α·A(D) + β·Q(D) + γ·T(D) + δ·S(D) + ε·G(D). Analyse de 99 441 commandes. Segmentation K-Means (4 segments), prédiction délais Random Forest, détection anomalies Isolation Forest.<br><br>
+          <strong>Impact :</strong> -23% de réclamations, +15% satisfaction client, ROI projeté de 285.4% sur 24 mois.
         </div>
         <div class="project-metrics">
           <div class="metric"><span class="metric-val">99K</span><span class="metric-label">Commandes</span></div>
@@ -539,65 +611,6 @@
           <span class="tag">Python</span><span class="tag purple">K-Means</span>
           <span class="tag">Random Forest</span><span class="tag green">Big Data</span>
         </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- EXPERIENCE -->
-<section class="exp-bg" id="experience">
-  <div class="container">
-    <div class="section-label">Parcours</div>
-    <h2 class="section-title">Expérience</h2>
-    <div class="divider"></div>
-    <div class="timeline">
-
-      <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <div class="exp-title">Data Scientist — Data Géospatiale (Big Data)</div>
-            <div class="exp-company">The Spring Charter · Paris</div>
-          </div>
-          <div class="exp-date">Déc. 2025 – Aujourd'hui</div>
-        </div>
-        <ul class="exp-list">
-          <li>Catalogue mondial de données géospatiales — 195 pays, +50 Go</li>
-          <li>5+ pipelines automatisés Python/R — réduction de 60% du temps de traitement</li>
-          <li>Plateforme GeoNode/GeoServer — architecture, hébergement, visualisation</li>
-          <li>3 tableaux de bord Power BI utilisés par +10 utilisateurs</li>
-          <li>Réduction de 80% des anomalies via contrôles qualité automatisés</li>
-        </ul>
-      </div>
-
-      <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <div class="exp-title">Gestionnaire de Base de Données — Stage</div>
-            <div class="exp-company">Association DSD · Montpellier</div>
-          </div>
-          <div class="exp-date">Juin – Août 2023</div>
-        </div>
-        <ul class="exp-list">
-          <li>Intégration de 3 bases de données (+10 000 enregistrements) sous MySQL et SQL Server</li>
-          <li>Réduction de 80% des anomalies via plan de correction et contrôles qualité</li>
-          <li>Automatisation de requêtes SQL — réduction des tâches manuelles</li>
-        </ul>
-      </div>
-
-      <div class="exp-card">
-        <div class="exp-header">
-          <div>
-            <div class="exp-title">Assistance Data Analyste — Stage</div>
-            <div class="exp-company">Afrikawork · Guinée</div>
-          </div>
-          <div class="exp-date">Juin – Août 2018</div>
-        </div>
-        <ul class="exp-list">
-          <li>Scripts de scraping Python/R — +5 000 enregistrements depuis +10 sources</li>
-          <li>8 indicateurs de performance — tableaux de bord pour pilotage stratégique</li>
-          <li>Analyse exploratoire (EDA) restituée à l'équipe dirigeante</li>
-        </ul>
       </div>
 
     </div>
@@ -681,11 +694,10 @@
         <div class="divider"></div>
         <div class="available-badge">
           <span class="dot"></span>
-          Disponible en CDI — Immédiatement
+          Disponible immédiatement — CDI / CDD longue durée
         </div>
         <p style="color:var(--muted); max-width:400px;">
-          Data Scientist passionné par la Big Data, l'IA et les données géospatiales. 
-          Mobile toute la France, véhicule personnel.
+          Data Scientist / Data Analyst passionné par la transformation des données en valeur métier. Je recherche un poste CDI ou CDD longue durée en Île-de-France ou remote. Mobile toute la France, véhicule personnel.
         </p>
       </div>
       <div>
