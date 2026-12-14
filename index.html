@@ -247,10 +247,10 @@
     .exp-intro { font-size: 0.92rem; color: var(--text-secondary); margin-top: 0.5rem; margin-bottom: 0.25rem; font-style: italic; line-height: 1.5; }
     .exp-list { list-style: none; margin-top: 0.75rem; }
     .exp-list li {
-      color: var(--muted); font-size: 0.9rem; padding: 0.25rem 0;
-      display: flex; gap: 0.5rem;
+      color: var(--muted); font-size: 0.9rem; padding: 0.25rem 0 0.25rem 1.5rem;
+      position: relative;
     }
-    .exp-list li::before { content: "→"; color: var(--accent); flex-shrink: 0; }
+    .exp-list li::before { content: "→"; color: var(--accent); position: absolute; left: 0; }
 
     /* ── CERTIFICATIONS ── */
     .certs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
@@ -327,7 +327,7 @@
       <p class="hero-subtitle">
         Data Scientist / Data Analyst passionné par la transformation des données en valeur métier.<br />
         Disponible en freelance (missions à distance ou sur site) ou en CDI — Île-de-France, mobile toute la France.<br />
-        Python, R, SQL, Power BI, QGIS · 195 pays analysés · +50 Go de données · MAPE &lt; 5%
+        Python, R, SQL, Power BI, QGIS · 195 pays analysés · +50 Go de données · MAPE 3,1 %
       </p>
       <div class="hero-stats">
         <div class="stat">
@@ -343,8 +343,8 @@
           <span class="stat-label">Temps de traitement</span>
         </div>
         <div class="stat">
-          <span class="stat-num">&lt;5%</span>
-          <span class="stat-label">MAPE modèles ML</span>
+          <span class="stat-num">3,1%</span>
+          <span class="stat-label">MAPE meilleur modèle</span>
         </div>
       </div>
       <div class="hero-btns">
@@ -528,7 +528,7 @@
         <div class="project-desc">
           <strong>Problème :</strong> Les agences et investisseurs manquent d'outils fiables pour anticiper l'évolution des prix au m² à Paris.<br><br>
           <strong>Démarche :</strong> Analyse de 10 ans de transactions DVF (2010–2020). Pipeline complet : nettoyage → tests ADF/Shapiro-Wilk → décomposition STL → ARIMA → SARIMA → SARIMAX avec taux BCE comme variable exogène.<br><br>
-          <strong>Impact :</strong> Un investisseur aurait pu économiser 16 000 € sur un 20m² en anticipant la baisse COVID de -800 €/m² grâce au modèle.
+          <strong>Impact :</strong> MAPE &lt; 5 %. Illustration : anticiper la baisse COVID (environ -800 €/m²) représenterait une économie potentielle estimée à 16 000 € sur un 20 m².
         </div>
         <div class="project-metrics">
           <div class="metric"><span class="metric-val">+500K</span><span class="metric-label">Transactions</span></div>
@@ -552,7 +552,7 @@
         <div class="project-desc">
           <strong>Problème :</strong> Une erreur de prévision de 1 GW force RTE à activer des centrales de pointe coûteuses. Améliorer la précision = millions d'euros d'économies.<br><br>
           <strong>Démarche :</strong> +26 000 points horaires RTE (2021-2024). 3 saisonnalités détectées (annuelle, hebdomadaire, journalière). Comparaison ARIMA, SARIMA, Prophet et LSTM sur horizon 90 jours.<br><br>
-          <strong>Impact :</strong> MAPE de 3,1 % (LSTM) permettant d'éviter l'activation de 2-3 turbines à gaz par semaine, soit ~500 000 €/semaine d'économies potentielles.
+          <strong>Impact :</strong> MAPE de 3,1 % (LSTM). Une prévision plus précise aide à limiter le recours aux centrales de pointe, source d'économies importantes pour le gestionnaire du réseau.
         </div>
         <div class="project-metrics">
           <div class="metric"><span class="metric-val">+26K</span><span class="metric-label">Points horaires</span></div>
@@ -574,7 +574,7 @@
         </div>
         <div class="project-title">Détection de Fake News par IA</div>
         <div class="project-desc">
-          <strong>Problème :</strong> 73% des Français exposés aux fake news. Les plateformes peinent à modérer manuellement des millions de contenus quotidiens.<br><br>
+          <strong>Problème :</strong> Les fausses informations circulent massivement en ligne et les plateformes peinent à modérer manuellement des millions de contenus quotidiens.<br><br>
           <strong>Démarche :</strong> Projet de groupe M1 (4 personnes), rôle Data Scientist. Classification de 78 134 articles (Kaggle/Reuters/BuzzFeed). Pipeline NLP complet : nettoyage → TF-IDF → tokenisation Keras. Comparaison de 4 modèles ML et d'un modèle Deep Learning.<br><br>
           <strong>Enseignement clé :</strong> La Régression Logistique (94,9 %) surpasse le Deep Learning (92,7 %) — un modèle simple bien calibré bat un modèle complexe.
         </div>
@@ -598,9 +598,9 @@
         </div>
         <div class="project-title">Mémoire M2 — Fluidité des Données E-Commerce</div>
         <div class="project-desc">
-          <strong>Problème :</strong> 23% des réclamations clients Olist liées à une mauvaise circulation de l'information (délais, statuts). Comment mesurer et optimiser la fluidité des données ?<br><br>
+          <strong>Problème :</strong> Une part importante des réclamations clients Olist vient d'une mauvaise circulation de l'information (délais, statuts). Comment mesurer et optimiser la fluidité des données ?<br><br>
           <strong>Démarche :</strong> Modèle F(D) = α·A(D) + β·Q(D) + γ·T(D) + δ·S(D) + ε·G(D). Analyse de 99 441 commandes. Segmentation K-Means (4 segments), prédiction délais Random Forest, détection anomalies Isolation Forest.<br><br>
-          <strong>Impact :</strong> -23% de réclamations, +15% satisfaction client, ROI projeté de 285.4% sur 24 mois.
+          <strong>Impact estimé :</strong> -23 % de réclamations et +15 % de satisfaction client grâce aux recommandations, ROI projeté de 285,4 % sur 24 mois.
         </div>
         <div class="project-metrics">
           <div class="metric"><span class="metric-val">99K</span><span class="metric-label">Commandes</span></div>
@@ -635,7 +635,7 @@
       <div class="cert-card">
         <div class="cert-icon">🎓</div>
         <div>
-          <div class="cert-name">Master IA & Management</div>
+          <div class="cert-name">Mastère IA & Management — Titre RNCP niveau 7 (Bac+5)</div>
           <div class="cert-org">IA School · Paris</div>
           <div class="cert-date">2023 – 2026</div>
         </div>
@@ -659,7 +659,7 @@
       <div class="cert-card">
         <div class="cert-icon">🎓</div>
         <div>
-          <div class="cert-name">Licence Big Data & Management</div>
+          <div class="cert-name">Bachelor in Artificial Intelligence & Business (Bac+3)</div>
           <div class="cert-org">IA School · Paris</div>
           <div class="cert-date">2022 – 2023</div>
         </div>
